@@ -42,7 +42,7 @@ public class Day4 {
                 break;
             case 7:
                 System.out.println("星期日");
-                
+                break;
             default:
                 System.out.println("上班");
                 break;
