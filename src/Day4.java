@@ -48,8 +48,15 @@ public class Day4 {
                 break;
         }
 
-
-
+        
+       
     }
+    int val;
+    Day4 next;
+        
+     public Day4(int val){
+         this.val = val;
+         this.next =null;   
+        }
 
 }
